@@ -1,0 +1,79 @@
+{
+  "gemma-3-270m-it": {
+    "n": 15,
+    "validity_rates": {
+      "extracted": 0.8,
+      "xml_parse": 0.8,
+      "svg_root": 0.8,
+      "rasterizes": 0.8,
+      "nonempty": 0
+    },
+    "quality": {
+      "avg_clip_score": null,
+      "avg_nonbg_pixel_ratio": null,
+      "avg_element_count": 0.8
+    },
+    "error_stages": {
+      "extracted": 3,
+      "nonempty": 12
+    },
+    "by_category": {
+      "simple_shape": {
+        "n": 5,
+        "nonempty": 0,
+        "clip": null,
+        "elems": 0.4
+      },
+      "composition": {
+        "n": 5,
+        "nonempty": 0,
+        "clip": null,
+        "elems": 1
+      },
+      "scene": {
+        "n": 5,
+        "nonempty": 0,
+        "clip": null,
+        "elems": 1
+      }
+    }
+  },
+  "gemma-3-1b-it": {
+    "n": 15,
+    "validity_rates": {
+      "extracted": 1,
+      "xml_parse": 1,
+      "svg_root": 1,
+      "rasterizes": 1,
+      "nonempty": 0.8
+    },
+    "quality": {
+      "avg_clip_score": 24.440474435687065,
+      "avg_nonbg_pixel_ratio": 0.10098775227864583,
+      "avg_element_count": 5
+    },
+    "error_stages": {
+      "nonempty": 3
+    },
+    "by_category": {
+      "simple_shape": {
+        "n": 5,
+        "nonempty": 0.4,
+        "clip": 30.270175635814667,
+        "elems": 2.4
+      },
+      "composition": {
+        "n": 5,
+        "nonempty": 1,
+        "clip": 25.256177186965942,
+        "elems": 6.8
+      },
+      "scene": {
+        "n": 5,
+        "nonempty": 1,
+        "clip": 21.292891204357147,
+        "elems": 5.8
+      }
+    }
+  }
+}

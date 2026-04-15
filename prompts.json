@@ -1,0 +1,17 @@
+[
+  {"id": "icon_001", "prompt": "a red circle", "category": "simple_shape"},
+  {"id": "icon_002", "prompt": "a blue square with rounded corners", "category": "simple_shape"},
+  {"id": "icon_003", "prompt": "a yellow five-pointed star", "category": "simple_shape"},
+  {"id": "icon_004", "prompt": "three horizontal lines stacked (a menu icon)", "category": "simple_shape"},
+  {"id": "icon_005", "prompt": "a green checkmark", "category": "simple_shape"},
+  {"id": "icon_006", "prompt": "a simple house with a triangular roof", "category": "composition"},
+  {"id": "icon_007", "prompt": "a smiley face with two eyes and a curved mouth", "category": "composition"},
+  {"id": "icon_008", "prompt": "a sun with eight rays", "category": "composition"},
+  {"id": "icon_009", "prompt": "a heart shape in pink", "category": "composition"},
+  {"id": "icon_010", "prompt": "a tree with a brown trunk and green foliage", "category": "composition"},
+  {"id": "scene_001", "prompt": "a sailboat on the ocean with a sun in the sky", "category": "scene"},
+  {"id": "scene_002", "prompt": "a mountain with snow on top under a crescent moon", "category": "scene"},
+  {"id": "scene_003", "prompt": "a cat sitting next to a ball of yarn", "category": "scene"},
+  {"id": "scene_004", "prompt": "a bicycle with two wheels and a frame", "category": "scene"},
+  {"id": "scene_005", "prompt": "a pelican riding a bicycle", "category": "scene"}
+]

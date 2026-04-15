@@ -1,0 +1,358 @@
+{
+  "overall": {
+    "n": 15,
+    "extracted_rate": 0.8,
+    "xml_parse_rate": 0.8,
+    "svg_root_rate": 0.8,
+    "rasterize_rate": 0.8,
+    "nonempty_rate": 0,
+    "avg_element_count": 0.8,
+    "avg_unique_tags": 0,
+    "avg_clip_score": null,
+    "avg_nonbg_pixel_ratio": null
+  },
+  "by_category": {
+    "simple_shape": {
+      "n": 5,
+      "extracted_rate": 0.4,
+      "xml_parse_rate": 0.4,
+      "svg_root_rate": 0.4,
+      "rasterize_rate": 0.4,
+      "nonempty_rate": 0,
+      "avg_element_count": 0.4,
+      "avg_unique_tags": 0,
+      "avg_clip_score": null,
+      "avg_nonbg_pixel_ratio": null
+    },
+    "composition": {
+      "n": 5,
+      "extracted_rate": 1,
+      "xml_parse_rate": 1,
+      "svg_root_rate": 1,
+      "rasterize_rate": 1,
+      "nonempty_rate": 0,
+      "avg_element_count": 1,
+      "avg_unique_tags": 0,
+      "avg_clip_score": null,
+      "avg_nonbg_pixel_ratio": null
+    },
+    "scene": {
+      "n": 5,
+      "extracted_rate": 1,
+      "xml_parse_rate": 1,
+      "svg_root_rate": 1,
+      "rasterize_rate": 1,
+      "nonempty_rate": 0,
+      "avg_element_count": 1,
+      "avg_unique_tags": 0,
+      "avg_clip_score": null,
+      "avg_nonbg_pixel_ratio": null
+    }
+  },
+  "error_stage_counts": {
+    "extracted": 3,
+    "nonempty": 12
+  },
+  "rows": [
+    {
+      "id": "icon_001",
+      "prompt": "a red circle",
+      "category": "simple_shape",
+      "sample_idx": 0,
+      "n_tokens": 1,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": false,
+        "xml_parse": false,
+        "svg_root": false,
+        "rasterizes": false,
+        "nonempty": false,
+        "error_stage": "extracted",
+        "error_msg": "no <svg> block found in output",
+        "element_count": 0,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_002",
+      "prompt": "a blue square with rounded corners",
+      "category": "simple_shape",
+      "sample_idx": 0,
+      "n_tokens": 1,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": false,
+        "xml_parse": false,
+        "svg_root": false,
+        "rasterizes": false,
+        "nonempty": false,
+        "error_stage": "extracted",
+        "error_msg": "no <svg> block found in output",
+        "element_count": 0,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_003",
+      "prompt": "a yellow five-pointed star",
+      "category": "simple_shape",
+      "sample_idx": 0,
+      "n_tokens": 52,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_004",
+      "prompt": "three horizontal lines stacked (a menu icon)",
+      "category": "simple_shape",
+      "sample_idx": 0,
+      "n_tokens": 50,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_005",
+      "prompt": "a green checkmark",
+      "category": "simple_shape",
+      "sample_idx": 0,
+      "n_tokens": 1,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": false,
+        "xml_parse": false,
+        "svg_root": false,
+        "rasterizes": false,
+        "nonempty": false,
+        "error_stage": "extracted",
+        "error_msg": "no <svg> block found in output",
+        "element_count": 0,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_006",
+      "prompt": "a simple house with a triangular roof",
+      "category": "composition",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_007",
+      "prompt": "a smiley face with two eyes and a curved mouth",
+      "category": "composition",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_008",
+      "prompt": "a sun with eight rays",
+      "category": "composition",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_009",
+      "prompt": "a heart shape in pink",
+      "category": "composition",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "icon_010",
+      "prompt": "a tree with a brown trunk and green foliage",
+      "category": "composition",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "scene_001",
+      "prompt": "a sailboat on the ocean with a sun in the sky",
+      "category": "scene",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "scene_002",
+      "prompt": "a mountain with snow on top under a crescent moon",
+      "category": "scene",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "scene_003",
+      "prompt": "a cat sitting next to a ball of yarn",
+      "category": "scene",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "scene_004",
+      "prompt": "a bicycle with two wheels and a frame",
+      "category": "scene",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    },
+    {
+      "id": "scene_005",
+      "prompt": "a pelican riding a bicycle",
+      "category": "scene",
+      "sample_idx": 0,
+      "n_tokens": 51,
+      "finish_reason": "stop",
+      "validity": {
+        "extracted": true,
+        "xml_parse": true,
+        "svg_root": true,
+        "rasterizes": true,
+        "nonempty": false,
+        "error_stage": "nonempty",
+        "error_msg": "fully transparent",
+        "element_count": 1,
+        "unique_tags": 0
+      },
+      "quality": null
+    }
+  ]
+}
